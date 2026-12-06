@@ -1,2 +1,2 @@
-Program ułatwiający naukę oddychania pudełkowego.<br\>
-An app designed to help you master box breathing.
+Program ułatwiający naukę oddychania pudełkowego.    
+  An app designed to help you master box breathing.
